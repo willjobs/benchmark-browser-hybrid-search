@@ -76,10 +76,38 @@ async function snapshot(){
   }
   const save=await orama.save(odb);const serialized=JSON.stringify(save); const bytes=new TextEncoder().encode(serialized).byteLength;const start=now(); odb=orama.create({schema:{id:'string',text:'string',topic:'number',date:'number',group:'number',embedding:'vector[384]'}}); await orama.load(odb,JSON.parse(serialized)); return {bytes,reloadMs:now()-start};
 }
+async function exportIndex(){
+  if(engine==='numpy'){
+    const fn=py.globals.get('snapshot'), blob=fn(), bytes=blob.toJs();
+    blob.destroy();fn.destroy();
+    return {rows,matrix,bytes};
+  }
+  if(engine==='vec'||engine==='vec-demo')return {rows,bytes:sql.capi.sqlite3_js_db_export(db.pointer)};
+  return {rows,json:JSON.stringify(await orama.save(odb))};
+}
+async function importIndex(data){
+  rows=data.rows;
+  if(engine==='numpy'){
+    matrix=data.matrix;
+    const fn=py.globals.get('restore_full'), blob=py.toPy(data.bytes), converted=py.toPy(matrix);
+    try{fn(blob,JSON.stringify(rows),converted);}finally{fn.destroy();blob.destroy();converted.destroy();}
+  }else if(engine==='vec'||engine==='vec-demo'){
+    db.close(); db=new sql.oo1.DB(':memory:','c');
+    const ptr=sql.wasm.alloc(data.bytes.byteLength);
+    // Allocation may grow WASM memory; acquire a fresh heap view afterwards.
+    sql.wasm.heap8u().set(data.bytes,ptr);
+    const rc=sql.capi.sqlite3_deserialize(db.pointer,'main',ptr,data.bytes.byteLength,data.bytes.byteLength,sql.capi.SQLITE_DESERIALIZE_FREEONCLOSE|sql.capi.SQLITE_DESERIALIZE_RESIZEABLE);
+    if(rc!==0)throw new Error('sqlite3_deserialize returned '+rc);
+  }else{
+    odb=orama.create({schema:{id:'string',text:'string',topic:'number',date:'number',group:'number',embedding:'vector[384]'}});
+    await orama.load(odb,JSON.parse(data.json));
+  }
+  return {count:rows.length};
+}
 self.onmessage=async({data:{id,action,payload}})=>{
   const start=now();
   try{
-    let value=await ({init,build,query,snapshot}[action])(payload);
+    let value=await ({init,build,query,snapshot,exportIndex,importIndex}[action])(payload);
     self.postMessage({id,value,ms:now()-start,resources:action==='init'?performance.getEntriesByType('resource').map(x=>({name:x.name,transferSize:x.transferSize,encodedBodySize:x.encodedBodySize})):undefined});
   }catch(e){self.postMessage({id,error:String(e.stack||e),ms:now()-start});}
 };

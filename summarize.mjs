@@ -6,7 +6,10 @@ function quantile(values,p){
   const v=values.slice().sort((a,b)=>a-b);
   return v.length?v[Math.ceil(v.length*p)-1]:null;
 }
-const median=v=>quantile(v,.5);
+function median(values){
+  const v=values.slice().sort((a,b)=>a-b), mid=Math.floor(v.length/2);
+  return v.length?(v.length%2?v[mid]:(v[mid-1]+v[mid])/2):null;
+}
 const mean=v=>v.length?v.reduce((a,b)=>a+b,0)/v.length:null;
 const rows=[];
 for(const dataset of report.results){

@@ -35,3 +35,13 @@ def restore(blob):
     db.close()
     db=sqlite3.connect(':memory:')
     db.deserialize(blob)
+
+def restore_full(blob, rows, matrix):
+    global db, embeddings, topics, dates, groups
+    rows = json.loads(rows)
+    embeddings = np.frombuffer(matrix, dtype=np.float32).reshape(-1,384).copy()
+    topics = np.array([r['topic'] for r in rows])
+    dates = np.array([r['date'] for r in rows])
+    groups = np.array([r['group'] for r in rows])
+    db=sqlite3.connect(':memory:')
+    db.deserialize(blob)

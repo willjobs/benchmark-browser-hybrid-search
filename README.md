@@ -23,3 +23,9 @@ Run with `BROWSER=firefox` or `BROWSER=webkit` after installing the matching Pla
 The baseline uses Python/NumPy and Python's bundled SQLite. The vec candidate uses a separately distributed SQLite WASM runtime with the sqlite-vec extension. Orama uses the vendored local OSS npm dependency, bundled for browsers. All versions are pinned in package-lock.json.
 
 Results are in JSON, with the raw samples, environment, failures, and test cases. `node summarize.mjs results.json results.csv` groups samples by engine, size, mode, and filter. See [FINDINGS.md](FINDINGS.md) for results and decision.
+
+Use `NATIVE=0` to benchmark Orama's application-level RRF, lexical and vector modes without invoking its built-in hybrid ranker. This is useful for isolating ranker-specific failures.
+
+`npm run evidence` runs the additional judged evidence/provenance suite (fixture embeddings in evidence-vectors.json, regenerated with `node evidence-model.mjs`). `npm run memory` runs a separate Chrome process-RSS sampling pass on macOS or Linux, using CDP and `ps`. Both honor `CHROME`.
+
+`npm run persistence` additionally tests actual Chrome restart recovery through IndexedDB at 1,000 and 10,000 passages. It uses fresh temporary profiles and removes them at completion.

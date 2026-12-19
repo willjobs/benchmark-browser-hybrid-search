@@ -3,7 +3,7 @@ import {qualityRows,queries} from './fixtures.js';
 import fs from 'node:fs/promises';
 env.cacheDir='.cache';
 const model='Xenova/all-MiniLM-L6-v2';
-const extractor=await pipeline('feature-extraction',model,{dtype:'q8',device:'cpu'});
+const extractor=await pipeline('feature-extraction',model,{dtype:'q8',device:'cpu',revision:'751bff37182d3f1213fa05d7196b954e230abad9'});
 const texts=[...qualityRows.map(r=>r.text),...queries.map(q=>q.semantic)];
 const start=performance.now();
 const result=await extractor(texts,{pooling:'mean',normalize:true});

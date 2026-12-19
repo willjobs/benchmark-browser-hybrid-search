@@ -1,5 +1,5 @@
 import {corpus, vectors, qualityRows, queries, reference, matches} from './fixtures.js';
-window.benchmark = async function({engine,n,repeats=2,quality=false,model=null}) {
+window.benchmark = async function({engine,n,repeats=2,quality=false,model=null,native=true}) {
   const report={engine,n,quality,isolated:crossOriginIsolated,runs:[],errors:[]};
   const rows=quality?qualityRows:corpus(n), matrix=quality?new Float32Array(model.docs.flat()):vectors(n);
   const qVectors=quality?new Float32Array(model.queries.flat()):vectors(queries.length,917);
@@ -22,7 +22,7 @@ window.benchmark = async function({engine,n,repeats=2,quality=false,model=null})
           const q=queries[i],vector=qVectors.slice(i*384,(i+1)*384);
           for(const filter of [null,{topic:i},{group:i*2+1,date:quality?20260101:20240101}]){
             const referenceIds=iteration===0?reference(rows,matrix,vector,filter):null;
-            for(const mode of ['lexical','semantic','hybrid',...(engine==='orama'?['native']:[])]){
+            for(const mode of ['lexical','semantic','hybrid',...(engine==='orama'&&native?['native']:[])]){
               const result=await call('query',{mode,term:q.term,vector,filter});
               if(iteration<0)continue;
               const ids=result.value, hits=ids.map(id=>rows[id-1]);

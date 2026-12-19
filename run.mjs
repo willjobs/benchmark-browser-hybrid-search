@@ -24,7 +24,7 @@ try{
       console.log('START',engine,n||'quality');
       let result;
       try{
-        result=await Promise.race([page.evaluate(options=>window.benchmark(options),{engine,n,repeats:n===0?1:Number(process.env.REPEATS||2),quality:n===0,model:n===0?model:null}),new Promise((_,reject)=>{const timer=setTimeout(()=>reject(new Error('Dataset deadline exceeded')),Number(process.env.BUDGET||360000));timer.unref();})]);
+        result=await Promise.race([page.evaluate(options=>window.benchmark(options),{engine,n,repeats:n===0?1:Number(process.env.REPEATS||2),quality:n===0,model:n===0?model:null,native:process.env.NATIVE!=='0'}),new Promise((_,reject)=>{const timer=setTimeout(()=>reject(new Error('Dataset deadline exceeded')),Number(process.env.BUDGET||360000));timer.unref();})]);
       }catch(e){result={engine,n,errors:[{error:String(e)}]};}
       result.requests=requests;
       output.results.push(result);

@@ -1,0 +1,2351 @@
+{
+  "browser": "159.0.8154.108",
+  "pythonGate": {
+    "enable_load_extension": false,
+    "load_extension": false,
+    "omit_load_extension": 1,
+    "test_load": "AttributeError: 'sqlite3.Connection' object has no attribute 'enable_load_extension'"
+  },
+  "checks": [
+    {
+      "engine": "numpy",
+      "queries": [
+        {
+          "i": 0,
+          "mode": "lexical",
+          "ids": [
+            16
+          ],
+          "matches": [
+            {
+              "passageId": 16,
+              "commentId": 114,
+              "relevant": false,
+              "text": "I support the new air pollution limits, but my concerns are about emissions from distant power plants. No school sites were studied."
+            }
+          ],
+          "ndcg": 0,
+          "precision": 0
+        },
+        {
+          "i": 0,
+          "mode": "semantic",
+          "ids": [
+            1,
+            16,
+            11,
+            4,
+            2,
+            12,
+            15,
+            3,
+            6,
+            5
+          ],
+          "matches": [
+            {
+              "passageId": 1,
+              "commentId": 101,
+              "relevant": true,
+              "text": "I support stricter exhaust standards. Children at Jefferson Elementary breathe soot from diesel trucks every morning."
+            },
+            {
+              "passageId": 16,
+              "commentId": 114,
+              "relevant": false,
+              "text": "I support the new air pollution limits, but my concerns are about emissions from distant power plants. No school sites were studied."
+            },
+            {
+              "passageId": 11,
+              "commentId": 111,
+              "relevant": true,
+              "text": "I ask regulators to give priority to air quality. Exhaust particles are a health risk to students, as illustrated by several district reports."
+            },
+            {
+              "passageId": 4,
+              "commentId": 104,
+              "relevant": true,
+              "text": "I oppose the exhaust standards. The monitoring station next to Jefferson Elementary reports particulate levels below the threshold."
+            },
+            {
+              "passageId": 2,
+              "commentId": 102,
+              "relevant": true,
+              "text": "I support stricter exhaust standards. My daughter Elena Ortiz has asthma and attends Jefferson Elementary."
+            },
+            {
+              "passageId": 15,
+              "commentId": 113,
+              "relevant": false,
+              "text": "I am concerned about the high cost of buses as an unreliable solution to climate pollution."
+            },
+            {
+              "passageId": 3,
+              "commentId": 103,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. The agency must review the evidence before the hearing."
+            },
+            {
+              "passageId": 6,
+              "commentId": 106,
+              "relevant": false,
+              "text": "My family had a well contaminated with PFAS. We ask for mandatory testing for drinking-water contaminants."
+            },
+            {
+              "passageId": 5,
+              "commentId": 105,
+              "relevant": false,
+              "text": "I oppose the rule because updating freight trucks will impose compliance costs on small trucking companies."
+            }
+          ],
+          "ndcg": 0.9047172294870751,
+          "precision": 0.4
+        },
+        {
+          "i": 0,
+          "mode": "hybrid",
+          "ids": [
+            16,
+            1,
+            11,
+            4,
+            2,
+            12,
+            15,
+            3,
+            6,
+            5
+          ],
+          "matches": [
+            {
+              "passageId": 16,
+              "commentId": 114,
+              "relevant": false,
+              "text": "I support the new air pollution limits, but my concerns are about emissions from distant power plants. No school sites were studied."
+            },
+            {
+              "passageId": 1,
+              "commentId": 101,
+              "relevant": true,
+              "text": "I support stricter exhaust standards. Children at Jefferson Elementary breathe soot from diesel trucks every morning."
+            },
+            {
+              "passageId": 11,
+              "commentId": 111,
+              "relevant": true,
+              "text": "I ask regulators to give priority to air quality. Exhaust particles are a health risk to students, as illustrated by several district reports."
+            },
+            {
+              "passageId": 4,
+              "commentId": 104,
+              "relevant": true,
+              "text": "I oppose the exhaust standards. The monitoring station next to Jefferson Elementary reports particulate levels below the threshold."
+            },
+            {
+              "passageId": 2,
+              "commentId": 102,
+              "relevant": true,
+              "text": "I support stricter exhaust standards. My daughter Elena Ortiz has asthma and attends Jefferson Elementary."
+            },
+            {
+              "passageId": 15,
+              "commentId": 113,
+              "relevant": false,
+              "text": "I am concerned about the high cost of buses as an unreliable solution to climate pollution."
+            },
+            {
+              "passageId": 3,
+              "commentId": 103,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. The agency must review the evidence before the hearing."
+            },
+            {
+              "passageId": 6,
+              "commentId": 106,
+              "relevant": false,
+              "text": "My family had a well contaminated with PFAS. We ask for mandatory testing for drinking-water contaminants."
+            },
+            {
+              "passageId": 5,
+              "commentId": 105,
+              "relevant": false,
+              "text": "I oppose the rule because updating freight trucks will impose compliance costs on small trucking companies."
+            }
+          ],
+          "ndcg": 0.7606395682357036,
+          "precision": 0.4
+        },
+        {
+          "i": 1,
+          "mode": "lexical",
+          "ids": [
+            2
+          ],
+          "matches": [
+            {
+              "passageId": 2,
+              "commentId": 102,
+              "relevant": true,
+              "text": "I support stricter exhaust standards. My daughter Elena Ortiz has asthma and attends Jefferson Elementary."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.1
+        },
+        {
+          "i": 1,
+          "mode": "semantic",
+          "ids": [
+            2,
+            1,
+            3
+          ],
+          "matches": [
+            {
+              "passageId": 2,
+              "commentId": 102,
+              "relevant": true,
+              "text": "I support stricter exhaust standards. My daughter Elena Ortiz has asthma and attends Jefferson Elementary."
+            },
+            {
+              "passageId": 1,
+              "commentId": 101,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. Children at Jefferson Elementary breathe soot from diesel trucks every morning."
+            },
+            {
+              "passageId": 3,
+              "commentId": 103,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. The agency must review the evidence before the hearing."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.1
+        },
+        {
+          "i": 1,
+          "mode": "hybrid",
+          "ids": [
+            2,
+            1,
+            3
+          ],
+          "matches": [
+            {
+              "passageId": 2,
+              "commentId": 102,
+              "relevant": true,
+              "text": "I support stricter exhaust standards. My daughter Elena Ortiz has asthma and attends Jefferson Elementary."
+            },
+            {
+              "passageId": 1,
+              "commentId": 101,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. Children at Jefferson Elementary breathe soot from diesel trucks every morning."
+            },
+            {
+              "passageId": 3,
+              "commentId": 103,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. The agency must review the evidence before the hearing."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.1
+        },
+        {
+          "i": 2,
+          "mode": "lexical",
+          "ids": [
+            8,
+            7,
+            6
+          ],
+          "matches": [
+            {
+              "passageId": 8,
+              "commentId": 108,
+              "relevant": true,
+              "text": "I agree with the drinking water threshold and oppose a longer compliance deadline."
+            },
+            {
+              "passageId": 7,
+              "commentId": 107,
+              "relevant": true,
+              "text": "Dr. Maya Chen testified: “drinking water” should be tested regularly. José García also testified."
+            },
+            {
+              "passageId": 6,
+              "commentId": 106,
+              "relevant": true,
+              "text": "My family had a well contaminated with PFAS. We ask for mandatory testing for drinking-water contaminants."
+            }
+          ],
+          "ndcg": 0.8318724637288826,
+          "precision": 0.3
+        },
+        {
+          "i": 2,
+          "mode": "semantic",
+          "ids": [
+            12,
+            6,
+            7,
+            8
+          ],
+          "matches": [
+            {
+              "passageId": 12,
+              "commentId": 111,
+              "relevant": true,
+              "text": "My second concern is the water supply: industrial chemicals have been detected in the wells east of town."
+            },
+            {
+              "passageId": 6,
+              "commentId": 106,
+              "relevant": true,
+              "text": "My family had a well contaminated with PFAS. We ask for mandatory testing for drinking-water contaminants."
+            },
+            {
+              "passageId": 7,
+              "commentId": 107,
+              "relevant": true,
+              "text": "Dr. Maya Chen testified: “drinking water” should be tested regularly. José García also testified."
+            },
+            {
+              "passageId": 8,
+              "commentId": 108,
+              "relevant": true,
+              "text": "I agree with the drinking water threshold and oppose a longer compliance deadline."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.4
+        },
+        {
+          "i": 2,
+          "mode": "hybrid",
+          "ids": [
+            8,
+            6,
+            7,
+            12
+          ],
+          "matches": [
+            {
+              "passageId": 8,
+              "commentId": 108,
+              "relevant": true,
+              "text": "I agree with the drinking water threshold and oppose a longer compliance deadline."
+            },
+            {
+              "passageId": 6,
+              "commentId": 106,
+              "relevant": true,
+              "text": "My family had a well contaminated with PFAS. We ask for mandatory testing for drinking-water contaminants."
+            },
+            {
+              "passageId": 7,
+              "commentId": 107,
+              "relevant": true,
+              "text": "Dr. Maya Chen testified: “drinking water” should be tested regularly. José García also testified."
+            },
+            {
+              "passageId": 12,
+              "commentId": 111,
+              "relevant": true,
+              "text": "My second concern is the water supply: industrial chemicals have been detected in the wells east of town."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.4
+        },
+        {
+          "i": 3,
+          "mode": "lexical",
+          "ids": [],
+          "matches": [],
+          "ndcg": 0,
+          "precision": 0
+        },
+        {
+          "i": 3,
+          "mode": "semantic",
+          "ids": [
+            14,
+            13
+          ],
+          "matches": [
+            {
+              "passageId": 14,
+              "commentId": 112,
+              "relevant": true,
+              "text": "Making home addresses public can expose individuals to harassment. Please keep personally identifying details confidential."
+            },
+            {
+              "passageId": 13,
+              "commentId": 111,
+              "relevant": true,
+              "text": "Lastly, I ask the agency to redact home addresses from the online public comment docket."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.2
+        },
+        {
+          "i": 3,
+          "mode": "hybrid",
+          "ids": [
+            14,
+            13
+          ],
+          "matches": [
+            {
+              "passageId": 14,
+              "commentId": 112,
+              "relevant": true,
+              "text": "Making home addresses public can expose individuals to harassment. Please keep personally identifying details confidential."
+            },
+            {
+              "passageId": 13,
+              "commentId": 111,
+              "relevant": true,
+              "text": "Lastly, I ask the agency to redact home addresses from the online public comment docket."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.2
+        },
+        {
+          "i": 4,
+          "mode": "lexical",
+          "ids": [],
+          "matches": [],
+          "ndcg": 0,
+          "precision": 0
+        },
+        {
+          "i": 4,
+          "mode": "semantic",
+          "ids": [
+            10,
+            15,
+            16,
+            5,
+            4,
+            12,
+            11,
+            1,
+            2,
+            9
+          ],
+          "matches": [
+            {
+              "passageId": 10,
+              "commentId": 110,
+              "relevant": true,
+              "text": "We need affordable buses to connect rural communities. The replacement fleet should use battery power."
+            },
+            {
+              "passageId": 15,
+              "commentId": 113,
+              "relevant": false,
+              "text": "I am concerned about the high cost of buses as an unreliable solution to climate pollution."
+            },
+            {
+              "passageId": 16,
+              "commentId": 114,
+              "relevant": false,
+              "text": "I support the new air pollution limits, but my concerns are about emissions from distant power plants. No school sites were studied."
+            },
+            {
+              "passageId": 5,
+              "commentId": 105,
+              "relevant": false,
+              "text": "I oppose the rule because updating freight trucks will impose compliance costs on small trucking companies."
+            },
+            {
+              "passageId": 4,
+              "commentId": 104,
+              "relevant": false,
+              "text": "I oppose the exhaust standards. The monitoring station next to Jefferson Elementary reports particulate levels below the threshold."
+            },
+            {
+              "passageId": 12,
+              "commentId": 111,
+              "relevant": false,
+              "text": "My second concern is the water supply: industrial chemicals have been detected in the wells east of town."
+            },
+            {
+              "passageId": 1,
+              "commentId": 101,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. Children at Jefferson Elementary breathe soot from diesel trucks every morning."
+            },
+            {
+              "passageId": 2,
+              "commentId": 102,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. My daughter Elena Ortiz has asthma and attends Jefferson Elementary."
+            },
+            {
+              "passageId": 9,
+              "commentId": 109,
+              "relevant": false,
+              "text": "The lake is a critical resting stop for migrating birds. Protect this habitat from development."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.1
+        },
+        {
+          "i": 4,
+          "mode": "hybrid",
+          "ids": [
+            10,
+            15,
+            16,
+            5,
+            4,
+            12,
+            11,
+            1,
+            2,
+            9
+          ],
+          "matches": [
+            {
+              "passageId": 10,
+              "commentId": 110,
+              "relevant": true,
+              "text": "We need affordable buses to connect rural communities. The replacement fleet should use battery power."
+            },
+            {
+              "passageId": 15,
+              "commentId": 113,
+              "relevant": false,
+              "text": "I am concerned about the high cost of buses as an unreliable solution to climate pollution."
+            },
+            {
+              "passageId": 16,
+              "commentId": 114,
+              "relevant": false,
+              "text": "I support the new air pollution limits, but my concerns are about emissions from distant power plants. No school sites were studied."
+            },
+            {
+              "passageId": 5,
+              "commentId": 105,
+              "relevant": false,
+              "text": "I oppose the rule because updating freight trucks will impose compliance costs on small trucking companies."
+            },
+            {
+              "passageId": 4,
+              "commentId": 104,
+              "relevant": false,
+              "text": "I oppose the exhaust standards. The monitoring station next to Jefferson Elementary reports particulate levels below the threshold."
+            },
+            {
+              "passageId": 12,
+              "commentId": 111,
+              "relevant": false,
+              "text": "My second concern is the water supply: industrial chemicals have been detected in the wells east of town."
+            },
+            {
+              "passageId": 1,
+              "commentId": 101,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. Children at Jefferson Elementary breathe soot from diesel trucks every morning."
+            },
+            {
+              "passageId": 2,
+              "commentId": 102,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. My daughter Elena Ortiz has asthma and attends Jefferson Elementary."
+            },
+            {
+              "passageId": 9,
+              "commentId": 109,
+              "relevant": false,
+              "text": "The lake is a critical resting stop for migrating birds. Protect this habitat from development."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.1
+        },
+        {
+          "i": 5,
+          "mode": "lexical",
+          "ids": [],
+          "matches": [],
+          "ndcg": 0,
+          "precision": 0
+        },
+        {
+          "i": 5,
+          "mode": "semantic",
+          "ids": [
+            5
+          ],
+          "matches": [
+            {
+              "passageId": 5,
+              "commentId": 105,
+              "relevant": true,
+              "text": "I oppose the rule because updating freight trucks will impose compliance costs on small trucking companies."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.1
+        },
+        {
+          "i": 5,
+          "mode": "hybrid",
+          "ids": [
+            5
+          ],
+          "matches": [
+            {
+              "passageId": 5,
+              "commentId": 105,
+              "relevant": true,
+              "text": "I oppose the rule because updating freight trucks will impose compliance costs on small trucking companies."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.1
+        }
+      ],
+      "regressions": [
+        {
+          "name": "personalized phrase",
+          "term": "Elena Ortiz",
+          "expectedLiteral": [
+            2
+          ],
+          "ids": [
+            2
+          ],
+          "exactLiteralMatch": true
+        },
+        {
+          "name": "quoted phrase",
+          "term": "drinking water",
+          "expectedLiteral": [
+            7,
+            8
+          ],
+          "ids": [
+            8,
+            7,
+            6
+          ],
+          "exactLiteralMatch": false
+        },
+        {
+          "name": "case",
+          "term": "MAYA CHEN",
+          "expectedLiteral": [
+            7
+          ],
+          "ids": [
+            7
+          ],
+          "exactLiteralMatch": true
+        },
+        {
+          "name": "accent",
+          "term": "José García",
+          "expectedLiteral": [
+            7
+          ],
+          "ids": [
+            7
+          ],
+          "exactLiteralMatch": true
+        },
+        {
+          "name": "accent folding",
+          "term": "Jose Garcia",
+          "expectedLiteral": [],
+          "ids": [
+            7
+          ],
+          "exactLiteralMatch": false
+        },
+        {
+          "name": "no match",
+          "term": "nonexistent token",
+          "expectedLiteral": [],
+          "ids": [],
+          "exactLiteralMatch": true
+        },
+        {
+          "name": "multi-topic provenance",
+          "term": "home addresses",
+          "expectedLiteral": [
+            13,
+            14
+          ],
+          "ids": [
+            13,
+            14
+          ],
+          "exactLiteralMatch": true
+        },
+        {
+          "name": "Boolean NOT",
+          "expectedLiteral": [
+            1,
+            3,
+            4
+          ],
+          "ids": [
+            3,
+            1,
+            4
+          ],
+          "exactLiteralMatch": true
+        }
+      ]
+    },
+    {
+      "engine": "vec",
+      "queries": [
+        {
+          "i": 0,
+          "mode": "lexical",
+          "ids": [
+            16
+          ],
+          "matches": [
+            {
+              "passageId": 16,
+              "commentId": 114,
+              "relevant": false,
+              "text": "I support the new air pollution limits, but my concerns are about emissions from distant power plants. No school sites were studied."
+            }
+          ],
+          "ndcg": 0,
+          "precision": 0
+        },
+        {
+          "i": 0,
+          "mode": "semantic",
+          "ids": [
+            1,
+            16,
+            11,
+            4,
+            2,
+            12,
+            15,
+            3,
+            6,
+            5
+          ],
+          "matches": [
+            {
+              "passageId": 1,
+              "commentId": 101,
+              "relevant": true,
+              "text": "I support stricter exhaust standards. Children at Jefferson Elementary breathe soot from diesel trucks every morning."
+            },
+            {
+              "passageId": 16,
+              "commentId": 114,
+              "relevant": false,
+              "text": "I support the new air pollution limits, but my concerns are about emissions from distant power plants. No school sites were studied."
+            },
+            {
+              "passageId": 11,
+              "commentId": 111,
+              "relevant": true,
+              "text": "I ask regulators to give priority to air quality. Exhaust particles are a health risk to students, as illustrated by several district reports."
+            },
+            {
+              "passageId": 4,
+              "commentId": 104,
+              "relevant": true,
+              "text": "I oppose the exhaust standards. The monitoring station next to Jefferson Elementary reports particulate levels below the threshold."
+            },
+            {
+              "passageId": 2,
+              "commentId": 102,
+              "relevant": true,
+              "text": "I support stricter exhaust standards. My daughter Elena Ortiz has asthma and attends Jefferson Elementary."
+            },
+            {
+              "passageId": 15,
+              "commentId": 113,
+              "relevant": false,
+              "text": "I am concerned about the high cost of buses as an unreliable solution to climate pollution."
+            },
+            {
+              "passageId": 3,
+              "commentId": 103,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. The agency must review the evidence before the hearing."
+            },
+            {
+              "passageId": 6,
+              "commentId": 106,
+              "relevant": false,
+              "text": "My family had a well contaminated with PFAS. We ask for mandatory testing for drinking-water contaminants."
+            },
+            {
+              "passageId": 5,
+              "commentId": 105,
+              "relevant": false,
+              "text": "I oppose the rule because updating freight trucks will impose compliance costs on small trucking companies."
+            }
+          ],
+          "ndcg": 0.9047172294870751,
+          "precision": 0.4
+        },
+        {
+          "i": 0,
+          "mode": "hybrid",
+          "ids": [
+            16,
+            1,
+            11,
+            4,
+            2,
+            12,
+            15,
+            3,
+            6,
+            5
+          ],
+          "matches": [
+            {
+              "passageId": 16,
+              "commentId": 114,
+              "relevant": false,
+              "text": "I support the new air pollution limits, but my concerns are about emissions from distant power plants. No school sites were studied."
+            },
+            {
+              "passageId": 1,
+              "commentId": 101,
+              "relevant": true,
+              "text": "I support stricter exhaust standards. Children at Jefferson Elementary breathe soot from diesel trucks every morning."
+            },
+            {
+              "passageId": 11,
+              "commentId": 111,
+              "relevant": true,
+              "text": "I ask regulators to give priority to air quality. Exhaust particles are a health risk to students, as illustrated by several district reports."
+            },
+            {
+              "passageId": 4,
+              "commentId": 104,
+              "relevant": true,
+              "text": "I oppose the exhaust standards. The monitoring station next to Jefferson Elementary reports particulate levels below the threshold."
+            },
+            {
+              "passageId": 2,
+              "commentId": 102,
+              "relevant": true,
+              "text": "I support stricter exhaust standards. My daughter Elena Ortiz has asthma and attends Jefferson Elementary."
+            },
+            {
+              "passageId": 15,
+              "commentId": 113,
+              "relevant": false,
+              "text": "I am concerned about the high cost of buses as an unreliable solution to climate pollution."
+            },
+            {
+              "passageId": 3,
+              "commentId": 103,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. The agency must review the evidence before the hearing."
+            },
+            {
+              "passageId": 6,
+              "commentId": 106,
+              "relevant": false,
+              "text": "My family had a well contaminated with PFAS. We ask for mandatory testing for drinking-water contaminants."
+            },
+            {
+              "passageId": 5,
+              "commentId": 105,
+              "relevant": false,
+              "text": "I oppose the rule because updating freight trucks will impose compliance costs on small trucking companies."
+            }
+          ],
+          "ndcg": 0.7606395682357036,
+          "precision": 0.4
+        },
+        {
+          "i": 1,
+          "mode": "lexical",
+          "ids": [
+            2
+          ],
+          "matches": [
+            {
+              "passageId": 2,
+              "commentId": 102,
+              "relevant": true,
+              "text": "I support stricter exhaust standards. My daughter Elena Ortiz has asthma and attends Jefferson Elementary."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.1
+        },
+        {
+          "i": 1,
+          "mode": "semantic",
+          "ids": [
+            2,
+            1,
+            3
+          ],
+          "matches": [
+            {
+              "passageId": 2,
+              "commentId": 102,
+              "relevant": true,
+              "text": "I support stricter exhaust standards. My daughter Elena Ortiz has asthma and attends Jefferson Elementary."
+            },
+            {
+              "passageId": 1,
+              "commentId": 101,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. Children at Jefferson Elementary breathe soot from diesel trucks every morning."
+            },
+            {
+              "passageId": 3,
+              "commentId": 103,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. The agency must review the evidence before the hearing."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.1
+        },
+        {
+          "i": 1,
+          "mode": "hybrid",
+          "ids": [
+            2,
+            1,
+            3
+          ],
+          "matches": [
+            {
+              "passageId": 2,
+              "commentId": 102,
+              "relevant": true,
+              "text": "I support stricter exhaust standards. My daughter Elena Ortiz has asthma and attends Jefferson Elementary."
+            },
+            {
+              "passageId": 1,
+              "commentId": 101,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. Children at Jefferson Elementary breathe soot from diesel trucks every morning."
+            },
+            {
+              "passageId": 3,
+              "commentId": 103,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. The agency must review the evidence before the hearing."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.1
+        },
+        {
+          "i": 2,
+          "mode": "lexical",
+          "ids": [
+            8,
+            7,
+            6
+          ],
+          "matches": [
+            {
+              "passageId": 8,
+              "commentId": 108,
+              "relevant": true,
+              "text": "I agree with the drinking water threshold and oppose a longer compliance deadline."
+            },
+            {
+              "passageId": 7,
+              "commentId": 107,
+              "relevant": true,
+              "text": "Dr. Maya Chen testified: “drinking water” should be tested regularly. José García also testified."
+            },
+            {
+              "passageId": 6,
+              "commentId": 106,
+              "relevant": true,
+              "text": "My family had a well contaminated with PFAS. We ask for mandatory testing for drinking-water contaminants."
+            }
+          ],
+          "ndcg": 0.8318724637288826,
+          "precision": 0.3
+        },
+        {
+          "i": 2,
+          "mode": "semantic",
+          "ids": [
+            12,
+            6,
+            7,
+            8
+          ],
+          "matches": [
+            {
+              "passageId": 12,
+              "commentId": 111,
+              "relevant": true,
+              "text": "My second concern is the water supply: industrial chemicals have been detected in the wells east of town."
+            },
+            {
+              "passageId": 6,
+              "commentId": 106,
+              "relevant": true,
+              "text": "My family had a well contaminated with PFAS. We ask for mandatory testing for drinking-water contaminants."
+            },
+            {
+              "passageId": 7,
+              "commentId": 107,
+              "relevant": true,
+              "text": "Dr. Maya Chen testified: “drinking water” should be tested regularly. José García also testified."
+            },
+            {
+              "passageId": 8,
+              "commentId": 108,
+              "relevant": true,
+              "text": "I agree with the drinking water threshold and oppose a longer compliance deadline."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.4
+        },
+        {
+          "i": 2,
+          "mode": "hybrid",
+          "ids": [
+            8,
+            6,
+            7,
+            12
+          ],
+          "matches": [
+            {
+              "passageId": 8,
+              "commentId": 108,
+              "relevant": true,
+              "text": "I agree with the drinking water threshold and oppose a longer compliance deadline."
+            },
+            {
+              "passageId": 6,
+              "commentId": 106,
+              "relevant": true,
+              "text": "My family had a well contaminated with PFAS. We ask for mandatory testing for drinking-water contaminants."
+            },
+            {
+              "passageId": 7,
+              "commentId": 107,
+              "relevant": true,
+              "text": "Dr. Maya Chen testified: “drinking water” should be tested regularly. José García also testified."
+            },
+            {
+              "passageId": 12,
+              "commentId": 111,
+              "relevant": true,
+              "text": "My second concern is the water supply: industrial chemicals have been detected in the wells east of town."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.4
+        },
+        {
+          "i": 3,
+          "mode": "lexical",
+          "ids": [],
+          "matches": [],
+          "ndcg": 0,
+          "precision": 0
+        },
+        {
+          "i": 3,
+          "mode": "semantic",
+          "ids": [
+            14,
+            13
+          ],
+          "matches": [
+            {
+              "passageId": 14,
+              "commentId": 112,
+              "relevant": true,
+              "text": "Making home addresses public can expose individuals to harassment. Please keep personally identifying details confidential."
+            },
+            {
+              "passageId": 13,
+              "commentId": 111,
+              "relevant": true,
+              "text": "Lastly, I ask the agency to redact home addresses from the online public comment docket."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.2
+        },
+        {
+          "i": 3,
+          "mode": "hybrid",
+          "ids": [
+            14,
+            13
+          ],
+          "matches": [
+            {
+              "passageId": 14,
+              "commentId": 112,
+              "relevant": true,
+              "text": "Making home addresses public can expose individuals to harassment. Please keep personally identifying details confidential."
+            },
+            {
+              "passageId": 13,
+              "commentId": 111,
+              "relevant": true,
+              "text": "Lastly, I ask the agency to redact home addresses from the online public comment docket."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.2
+        },
+        {
+          "i": 4,
+          "mode": "lexical",
+          "ids": [],
+          "matches": [],
+          "ndcg": 0,
+          "precision": 0
+        },
+        {
+          "i": 4,
+          "mode": "semantic",
+          "ids": [
+            10,
+            15,
+            16,
+            5,
+            4,
+            12,
+            11,
+            1,
+            2,
+            9
+          ],
+          "matches": [
+            {
+              "passageId": 10,
+              "commentId": 110,
+              "relevant": true,
+              "text": "We need affordable buses to connect rural communities. The replacement fleet should use battery power."
+            },
+            {
+              "passageId": 15,
+              "commentId": 113,
+              "relevant": false,
+              "text": "I am concerned about the high cost of buses as an unreliable solution to climate pollution."
+            },
+            {
+              "passageId": 16,
+              "commentId": 114,
+              "relevant": false,
+              "text": "I support the new air pollution limits, but my concerns are about emissions from distant power plants. No school sites were studied."
+            },
+            {
+              "passageId": 5,
+              "commentId": 105,
+              "relevant": false,
+              "text": "I oppose the rule because updating freight trucks will impose compliance costs on small trucking companies."
+            },
+            {
+              "passageId": 4,
+              "commentId": 104,
+              "relevant": false,
+              "text": "I oppose the exhaust standards. The monitoring station next to Jefferson Elementary reports particulate levels below the threshold."
+            },
+            {
+              "passageId": 12,
+              "commentId": 111,
+              "relevant": false,
+              "text": "My second concern is the water supply: industrial chemicals have been detected in the wells east of town."
+            },
+            {
+              "passageId": 1,
+              "commentId": 101,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. Children at Jefferson Elementary breathe soot from diesel trucks every morning."
+            },
+            {
+              "passageId": 2,
+              "commentId": 102,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. My daughter Elena Ortiz has asthma and attends Jefferson Elementary."
+            },
+            {
+              "passageId": 9,
+              "commentId": 109,
+              "relevant": false,
+              "text": "The lake is a critical resting stop for migrating birds. Protect this habitat from development."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.1
+        },
+        {
+          "i": 4,
+          "mode": "hybrid",
+          "ids": [
+            10,
+            15,
+            16,
+            5,
+            4,
+            12,
+            11,
+            1,
+            2,
+            9
+          ],
+          "matches": [
+            {
+              "passageId": 10,
+              "commentId": 110,
+              "relevant": true,
+              "text": "We need affordable buses to connect rural communities. The replacement fleet should use battery power."
+            },
+            {
+              "passageId": 15,
+              "commentId": 113,
+              "relevant": false,
+              "text": "I am concerned about the high cost of buses as an unreliable solution to climate pollution."
+            },
+            {
+              "passageId": 16,
+              "commentId": 114,
+              "relevant": false,
+              "text": "I support the new air pollution limits, but my concerns are about emissions from distant power plants. No school sites were studied."
+            },
+            {
+              "passageId": 5,
+              "commentId": 105,
+              "relevant": false,
+              "text": "I oppose the rule because updating freight trucks will impose compliance costs on small trucking companies."
+            },
+            {
+              "passageId": 4,
+              "commentId": 104,
+              "relevant": false,
+              "text": "I oppose the exhaust standards. The monitoring station next to Jefferson Elementary reports particulate levels below the threshold."
+            },
+            {
+              "passageId": 12,
+              "commentId": 111,
+              "relevant": false,
+              "text": "My second concern is the water supply: industrial chemicals have been detected in the wells east of town."
+            },
+            {
+              "passageId": 1,
+              "commentId": 101,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. Children at Jefferson Elementary breathe soot from diesel trucks every morning."
+            },
+            {
+              "passageId": 2,
+              "commentId": 102,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. My daughter Elena Ortiz has asthma and attends Jefferson Elementary."
+            },
+            {
+              "passageId": 9,
+              "commentId": 109,
+              "relevant": false,
+              "text": "The lake is a critical resting stop for migrating birds. Protect this habitat from development."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.1
+        },
+        {
+          "i": 5,
+          "mode": "lexical",
+          "ids": [],
+          "matches": [],
+          "ndcg": 0,
+          "precision": 0
+        },
+        {
+          "i": 5,
+          "mode": "semantic",
+          "ids": [
+            5
+          ],
+          "matches": [
+            {
+              "passageId": 5,
+              "commentId": 105,
+              "relevant": true,
+              "text": "I oppose the rule because updating freight trucks will impose compliance costs on small trucking companies."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.1
+        },
+        {
+          "i": 5,
+          "mode": "hybrid",
+          "ids": [
+            5
+          ],
+          "matches": [
+            {
+              "passageId": 5,
+              "commentId": 105,
+              "relevant": true,
+              "text": "I oppose the rule because updating freight trucks will impose compliance costs on small trucking companies."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.1
+        }
+      ],
+      "regressions": [
+        {
+          "name": "personalized phrase",
+          "term": "Elena Ortiz",
+          "expectedLiteral": [
+            2
+          ],
+          "ids": [
+            2
+          ],
+          "exactLiteralMatch": true
+        },
+        {
+          "name": "quoted phrase",
+          "term": "drinking water",
+          "expectedLiteral": [
+            7,
+            8
+          ],
+          "ids": [
+            8,
+            7,
+            6
+          ],
+          "exactLiteralMatch": false
+        },
+        {
+          "name": "case",
+          "term": "MAYA CHEN",
+          "expectedLiteral": [
+            7
+          ],
+          "ids": [
+            7
+          ],
+          "exactLiteralMatch": true
+        },
+        {
+          "name": "accent",
+          "term": "José García",
+          "expectedLiteral": [
+            7
+          ],
+          "ids": [
+            7
+          ],
+          "exactLiteralMatch": true
+        },
+        {
+          "name": "accent folding",
+          "term": "Jose Garcia",
+          "expectedLiteral": [],
+          "ids": [
+            7
+          ],
+          "exactLiteralMatch": false
+        },
+        {
+          "name": "no match",
+          "term": "nonexistent token",
+          "expectedLiteral": [],
+          "ids": [],
+          "exactLiteralMatch": true
+        },
+        {
+          "name": "multi-topic provenance",
+          "term": "home addresses",
+          "expectedLiteral": [
+            13,
+            14
+          ],
+          "ids": [
+            13,
+            14
+          ],
+          "exactLiteralMatch": true
+        },
+        {
+          "name": "Boolean NOT",
+          "expectedLiteral": [
+            1,
+            3,
+            4
+          ],
+          "ids": [
+            3,
+            1,
+            4
+          ],
+          "exactLiteralMatch": true
+        }
+      ]
+    },
+    {
+      "engine": "orama",
+      "queries": [
+        {
+          "i": 0,
+          "mode": "lexical",
+          "ids": [
+            16
+          ],
+          "matches": [
+            {
+              "passageId": 16,
+              "commentId": 114,
+              "relevant": false,
+              "text": "I support the new air pollution limits, but my concerns are about emissions from distant power plants. No school sites were studied."
+            }
+          ],
+          "ndcg": 0,
+          "precision": 0
+        },
+        {
+          "i": 0,
+          "mode": "semantic",
+          "ids": [
+            1,
+            16,
+            11,
+            4,
+            2,
+            12,
+            15,
+            3,
+            6,
+            5
+          ],
+          "matches": [
+            {
+              "passageId": 1,
+              "commentId": 101,
+              "relevant": true,
+              "text": "I support stricter exhaust standards. Children at Jefferson Elementary breathe soot from diesel trucks every morning."
+            },
+            {
+              "passageId": 16,
+              "commentId": 114,
+              "relevant": false,
+              "text": "I support the new air pollution limits, but my concerns are about emissions from distant power plants. No school sites were studied."
+            },
+            {
+              "passageId": 11,
+              "commentId": 111,
+              "relevant": true,
+              "text": "I ask regulators to give priority to air quality. Exhaust particles are a health risk to students, as illustrated by several district reports."
+            },
+            {
+              "passageId": 4,
+              "commentId": 104,
+              "relevant": true,
+              "text": "I oppose the exhaust standards. The monitoring station next to Jefferson Elementary reports particulate levels below the threshold."
+            },
+            {
+              "passageId": 2,
+              "commentId": 102,
+              "relevant": true,
+              "text": "I support stricter exhaust standards. My daughter Elena Ortiz has asthma and attends Jefferson Elementary."
+            },
+            {
+              "passageId": 15,
+              "commentId": 113,
+              "relevant": false,
+              "text": "I am concerned about the high cost of buses as an unreliable solution to climate pollution."
+            },
+            {
+              "passageId": 3,
+              "commentId": 103,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. The agency must review the evidence before the hearing."
+            },
+            {
+              "passageId": 6,
+              "commentId": 106,
+              "relevant": false,
+              "text": "My family had a well contaminated with PFAS. We ask for mandatory testing for drinking-water contaminants."
+            },
+            {
+              "passageId": 5,
+              "commentId": 105,
+              "relevant": false,
+              "text": "I oppose the rule because updating freight trucks will impose compliance costs on small trucking companies."
+            }
+          ],
+          "ndcg": 0.9047172294870751,
+          "precision": 0.4
+        },
+        {
+          "i": 0,
+          "mode": "hybrid",
+          "ids": [
+            16,
+            1,
+            11,
+            4,
+            2,
+            12,
+            15,
+            3,
+            6,
+            5
+          ],
+          "matches": [
+            {
+              "passageId": 16,
+              "commentId": 114,
+              "relevant": false,
+              "text": "I support the new air pollution limits, but my concerns are about emissions from distant power plants. No school sites were studied."
+            },
+            {
+              "passageId": 1,
+              "commentId": 101,
+              "relevant": true,
+              "text": "I support stricter exhaust standards. Children at Jefferson Elementary breathe soot from diesel trucks every morning."
+            },
+            {
+              "passageId": 11,
+              "commentId": 111,
+              "relevant": true,
+              "text": "I ask regulators to give priority to air quality. Exhaust particles are a health risk to students, as illustrated by several district reports."
+            },
+            {
+              "passageId": 4,
+              "commentId": 104,
+              "relevant": true,
+              "text": "I oppose the exhaust standards. The monitoring station next to Jefferson Elementary reports particulate levels below the threshold."
+            },
+            {
+              "passageId": 2,
+              "commentId": 102,
+              "relevant": true,
+              "text": "I support stricter exhaust standards. My daughter Elena Ortiz has asthma and attends Jefferson Elementary."
+            },
+            {
+              "passageId": 15,
+              "commentId": 113,
+              "relevant": false,
+              "text": "I am concerned about the high cost of buses as an unreliable solution to climate pollution."
+            },
+            {
+              "passageId": 3,
+              "commentId": 103,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. The agency must review the evidence before the hearing."
+            },
+            {
+              "passageId": 6,
+              "commentId": 106,
+              "relevant": false,
+              "text": "My family had a well contaminated with PFAS. We ask for mandatory testing for drinking-water contaminants."
+            },
+            {
+              "passageId": 5,
+              "commentId": 105,
+              "relevant": false,
+              "text": "I oppose the rule because updating freight trucks will impose compliance costs on small trucking companies."
+            }
+          ],
+          "ndcg": 0.7606395682357036,
+          "precision": 0.4
+        },
+        {
+          "i": 0,
+          "mode": "native",
+          "ids": [
+            16,
+            1,
+            11,
+            4,
+            2,
+            12,
+            15,
+            3,
+            6,
+            5
+          ],
+          "matches": [
+            {
+              "passageId": 16,
+              "commentId": 114,
+              "relevant": false,
+              "text": "I support the new air pollution limits, but my concerns are about emissions from distant power plants. No school sites were studied."
+            },
+            {
+              "passageId": 1,
+              "commentId": 101,
+              "relevant": true,
+              "text": "I support stricter exhaust standards. Children at Jefferson Elementary breathe soot from diesel trucks every morning."
+            },
+            {
+              "passageId": 11,
+              "commentId": 111,
+              "relevant": true,
+              "text": "I ask regulators to give priority to air quality. Exhaust particles are a health risk to students, as illustrated by several district reports."
+            },
+            {
+              "passageId": 4,
+              "commentId": 104,
+              "relevant": true,
+              "text": "I oppose the exhaust standards. The monitoring station next to Jefferson Elementary reports particulate levels below the threshold."
+            },
+            {
+              "passageId": 2,
+              "commentId": 102,
+              "relevant": true,
+              "text": "I support stricter exhaust standards. My daughter Elena Ortiz has asthma and attends Jefferson Elementary."
+            },
+            {
+              "passageId": 15,
+              "commentId": 113,
+              "relevant": false,
+              "text": "I am concerned about the high cost of buses as an unreliable solution to climate pollution."
+            },
+            {
+              "passageId": 3,
+              "commentId": 103,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. The agency must review the evidence before the hearing."
+            },
+            {
+              "passageId": 6,
+              "commentId": 106,
+              "relevant": false,
+              "text": "My family had a well contaminated with PFAS. We ask for mandatory testing for drinking-water contaminants."
+            },
+            {
+              "passageId": 5,
+              "commentId": 105,
+              "relevant": false,
+              "text": "I oppose the rule because updating freight trucks will impose compliance costs on small trucking companies."
+            }
+          ],
+          "ndcg": 0.7606395682357036,
+          "precision": 0.4
+        },
+        {
+          "i": 1,
+          "mode": "lexical",
+          "ids": [
+            2
+          ],
+          "matches": [
+            {
+              "passageId": 2,
+              "commentId": 102,
+              "relevant": true,
+              "text": "I support stricter exhaust standards. My daughter Elena Ortiz has asthma and attends Jefferson Elementary."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.1
+        },
+        {
+          "i": 1,
+          "mode": "semantic",
+          "ids": [
+            2,
+            1,
+            3
+          ],
+          "matches": [
+            {
+              "passageId": 2,
+              "commentId": 102,
+              "relevant": true,
+              "text": "I support stricter exhaust standards. My daughter Elena Ortiz has asthma and attends Jefferson Elementary."
+            },
+            {
+              "passageId": 1,
+              "commentId": 101,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. Children at Jefferson Elementary breathe soot from diesel trucks every morning."
+            },
+            {
+              "passageId": 3,
+              "commentId": 103,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. The agency must review the evidence before the hearing."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.1
+        },
+        {
+          "i": 1,
+          "mode": "hybrid",
+          "ids": [
+            2,
+            1,
+            3
+          ],
+          "matches": [
+            {
+              "passageId": 2,
+              "commentId": 102,
+              "relevant": true,
+              "text": "I support stricter exhaust standards. My daughter Elena Ortiz has asthma and attends Jefferson Elementary."
+            },
+            {
+              "passageId": 1,
+              "commentId": 101,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. Children at Jefferson Elementary breathe soot from diesel trucks every morning."
+            },
+            {
+              "passageId": 3,
+              "commentId": 103,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. The agency must review the evidence before the hearing."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.1
+        },
+        {
+          "i": 1,
+          "mode": "native",
+          "ids": [
+            2,
+            1,
+            3
+          ],
+          "matches": [
+            {
+              "passageId": 2,
+              "commentId": 102,
+              "relevant": true,
+              "text": "I support stricter exhaust standards. My daughter Elena Ortiz has asthma and attends Jefferson Elementary."
+            },
+            {
+              "passageId": 1,
+              "commentId": 101,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. Children at Jefferson Elementary breathe soot from diesel trucks every morning."
+            },
+            {
+              "passageId": 3,
+              "commentId": 103,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. The agency must review the evidence before the hearing."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.1
+        },
+        {
+          "i": 2,
+          "mode": "lexical",
+          "ids": [
+            8,
+            7
+          ],
+          "matches": [
+            {
+              "passageId": 8,
+              "commentId": 108,
+              "relevant": true,
+              "text": "I agree with the drinking water threshold and oppose a longer compliance deadline."
+            },
+            {
+              "passageId": 7,
+              "commentId": 107,
+              "relevant": true,
+              "text": "Dr. Maya Chen testified: “drinking water” should be tested regularly. José García also testified."
+            }
+          ],
+          "ndcg": 0.6366824387328317,
+          "precision": 0.2
+        },
+        {
+          "i": 2,
+          "mode": "semantic",
+          "ids": [
+            12,
+            6,
+            7,
+            8
+          ],
+          "matches": [
+            {
+              "passageId": 12,
+              "commentId": 111,
+              "relevant": true,
+              "text": "My second concern is the water supply: industrial chemicals have been detected in the wells east of town."
+            },
+            {
+              "passageId": 6,
+              "commentId": 106,
+              "relevant": true,
+              "text": "My family had a well contaminated with PFAS. We ask for mandatory testing for drinking-water contaminants."
+            },
+            {
+              "passageId": 7,
+              "commentId": 107,
+              "relevant": true,
+              "text": "Dr. Maya Chen testified: “drinking water” should be tested regularly. José García also testified."
+            },
+            {
+              "passageId": 8,
+              "commentId": 108,
+              "relevant": true,
+              "text": "I agree with the drinking water threshold and oppose a longer compliance deadline."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.4
+        },
+        {
+          "i": 2,
+          "mode": "hybrid",
+          "ids": [
+            8,
+            7,
+            12,
+            6
+          ],
+          "matches": [
+            {
+              "passageId": 8,
+              "commentId": 108,
+              "relevant": true,
+              "text": "I agree with the drinking water threshold and oppose a longer compliance deadline."
+            },
+            {
+              "passageId": 7,
+              "commentId": 107,
+              "relevant": true,
+              "text": "Dr. Maya Chen testified: “drinking water” should be tested regularly. José García also testified."
+            },
+            {
+              "passageId": 12,
+              "commentId": 111,
+              "relevant": true,
+              "text": "My second concern is the water supply: industrial chemicals have been detected in the wells east of town."
+            },
+            {
+              "passageId": 6,
+              "commentId": 106,
+              "relevant": true,
+              "text": "My family had a well contaminated with PFAS. We ask for mandatory testing for drinking-water contaminants."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.4
+        },
+        {
+          "i": 2,
+          "mode": "native",
+          "ids": [
+            7,
+            8,
+            12,
+            6
+          ],
+          "matches": [
+            {
+              "passageId": 7,
+              "commentId": 107,
+              "relevant": true,
+              "text": "Dr. Maya Chen testified: “drinking water” should be tested regularly. José García also testified."
+            },
+            {
+              "passageId": 8,
+              "commentId": 108,
+              "relevant": true,
+              "text": "I agree with the drinking water threshold and oppose a longer compliance deadline."
+            },
+            {
+              "passageId": 12,
+              "commentId": 111,
+              "relevant": true,
+              "text": "My second concern is the water supply: industrial chemicals have been detected in the wells east of town."
+            },
+            {
+              "passageId": 6,
+              "commentId": 106,
+              "relevant": true,
+              "text": "My family had a well contaminated with PFAS. We ask for mandatory testing for drinking-water contaminants."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.4
+        },
+        {
+          "i": 3,
+          "mode": "lexical",
+          "ids": [],
+          "matches": [],
+          "ndcg": 0,
+          "precision": 0
+        },
+        {
+          "i": 3,
+          "mode": "semantic",
+          "ids": [
+            14,
+            13
+          ],
+          "matches": [
+            {
+              "passageId": 14,
+              "commentId": 112,
+              "relevant": true,
+              "text": "Making home addresses public can expose individuals to harassment. Please keep personally identifying details confidential."
+            },
+            {
+              "passageId": 13,
+              "commentId": 111,
+              "relevant": true,
+              "text": "Lastly, I ask the agency to redact home addresses from the online public comment docket."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.2
+        },
+        {
+          "i": 3,
+          "mode": "hybrid",
+          "ids": [
+            14,
+            13
+          ],
+          "matches": [
+            {
+              "passageId": 14,
+              "commentId": 112,
+              "relevant": true,
+              "text": "Making home addresses public can expose individuals to harassment. Please keep personally identifying details confidential."
+            },
+            {
+              "passageId": 13,
+              "commentId": 111,
+              "relevant": true,
+              "text": "Lastly, I ask the agency to redact home addresses from the online public comment docket."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.2
+        },
+        {
+          "i": 3,
+          "mode": "native",
+          "ids": [
+            14,
+            13
+          ],
+          "matches": [
+            {
+              "passageId": 14,
+              "commentId": 112,
+              "relevant": true,
+              "text": "Making home addresses public can expose individuals to harassment. Please keep personally identifying details confidential."
+            },
+            {
+              "passageId": 13,
+              "commentId": 111,
+              "relevant": true,
+              "text": "Lastly, I ask the agency to redact home addresses from the online public comment docket."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.2
+        },
+        {
+          "i": 4,
+          "mode": "lexical",
+          "ids": [],
+          "matches": [],
+          "ndcg": 0,
+          "precision": 0
+        },
+        {
+          "i": 4,
+          "mode": "semantic",
+          "ids": [
+            10,
+            15,
+            16,
+            5,
+            4,
+            12,
+            11,
+            1,
+            2,
+            9
+          ],
+          "matches": [
+            {
+              "passageId": 10,
+              "commentId": 110,
+              "relevant": true,
+              "text": "We need affordable buses to connect rural communities. The replacement fleet should use battery power."
+            },
+            {
+              "passageId": 15,
+              "commentId": 113,
+              "relevant": false,
+              "text": "I am concerned about the high cost of buses as an unreliable solution to climate pollution."
+            },
+            {
+              "passageId": 16,
+              "commentId": 114,
+              "relevant": false,
+              "text": "I support the new air pollution limits, but my concerns are about emissions from distant power plants. No school sites were studied."
+            },
+            {
+              "passageId": 5,
+              "commentId": 105,
+              "relevant": false,
+              "text": "I oppose the rule because updating freight trucks will impose compliance costs on small trucking companies."
+            },
+            {
+              "passageId": 4,
+              "commentId": 104,
+              "relevant": false,
+              "text": "I oppose the exhaust standards. The monitoring station next to Jefferson Elementary reports particulate levels below the threshold."
+            },
+            {
+              "passageId": 12,
+              "commentId": 111,
+              "relevant": false,
+              "text": "My second concern is the water supply: industrial chemicals have been detected in the wells east of town."
+            },
+            {
+              "passageId": 1,
+              "commentId": 101,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. Children at Jefferson Elementary breathe soot from diesel trucks every morning."
+            },
+            {
+              "passageId": 2,
+              "commentId": 102,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. My daughter Elena Ortiz has asthma and attends Jefferson Elementary."
+            },
+            {
+              "passageId": 9,
+              "commentId": 109,
+              "relevant": false,
+              "text": "The lake is a critical resting stop for migrating birds. Protect this habitat from development."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.1
+        },
+        {
+          "i": 4,
+          "mode": "hybrid",
+          "ids": [
+            10,
+            15,
+            16,
+            5,
+            4,
+            12,
+            11,
+            1,
+            2,
+            9
+          ],
+          "matches": [
+            {
+              "passageId": 10,
+              "commentId": 110,
+              "relevant": true,
+              "text": "We need affordable buses to connect rural communities. The replacement fleet should use battery power."
+            },
+            {
+              "passageId": 15,
+              "commentId": 113,
+              "relevant": false,
+              "text": "I am concerned about the high cost of buses as an unreliable solution to climate pollution."
+            },
+            {
+              "passageId": 16,
+              "commentId": 114,
+              "relevant": false,
+              "text": "I support the new air pollution limits, but my concerns are about emissions from distant power plants. No school sites were studied."
+            },
+            {
+              "passageId": 5,
+              "commentId": 105,
+              "relevant": false,
+              "text": "I oppose the rule because updating freight trucks will impose compliance costs on small trucking companies."
+            },
+            {
+              "passageId": 4,
+              "commentId": 104,
+              "relevant": false,
+              "text": "I oppose the exhaust standards. The monitoring station next to Jefferson Elementary reports particulate levels below the threshold."
+            },
+            {
+              "passageId": 12,
+              "commentId": 111,
+              "relevant": false,
+              "text": "My second concern is the water supply: industrial chemicals have been detected in the wells east of town."
+            },
+            {
+              "passageId": 1,
+              "commentId": 101,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. Children at Jefferson Elementary breathe soot from diesel trucks every morning."
+            },
+            {
+              "passageId": 2,
+              "commentId": 102,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. My daughter Elena Ortiz has asthma and attends Jefferson Elementary."
+            },
+            {
+              "passageId": 9,
+              "commentId": 109,
+              "relevant": false,
+              "text": "The lake is a critical resting stop for migrating birds. Protect this habitat from development."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.1
+        },
+        {
+          "i": 4,
+          "mode": "native",
+          "ids": [
+            10,
+            15,
+            16,
+            5,
+            4,
+            12,
+            11,
+            1,
+            2,
+            9
+          ],
+          "matches": [
+            {
+              "passageId": 10,
+              "commentId": 110,
+              "relevant": true,
+              "text": "We need affordable buses to connect rural communities. The replacement fleet should use battery power."
+            },
+            {
+              "passageId": 15,
+              "commentId": 113,
+              "relevant": false,
+              "text": "I am concerned about the high cost of buses as an unreliable solution to climate pollution."
+            },
+            {
+              "passageId": 16,
+              "commentId": 114,
+              "relevant": false,
+              "text": "I support the new air pollution limits, but my concerns are about emissions from distant power plants. No school sites were studied."
+            },
+            {
+              "passageId": 5,
+              "commentId": 105,
+              "relevant": false,
+              "text": "I oppose the rule because updating freight trucks will impose compliance costs on small trucking companies."
+            },
+            {
+              "passageId": 4,
+              "commentId": 104,
+              "relevant": false,
+              "text": "I oppose the exhaust standards. The monitoring station next to Jefferson Elementary reports particulate levels below the threshold."
+            },
+            {
+              "passageId": 12,
+              "commentId": 111,
+              "relevant": false,
+              "text": "My second concern is the water supply: industrial chemicals have been detected in the wells east of town."
+            },
+            {
+              "passageId": 1,
+              "commentId": 101,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. Children at Jefferson Elementary breathe soot from diesel trucks every morning."
+            },
+            {
+              "passageId": 2,
+              "commentId": 102,
+              "relevant": false,
+              "text": "I support stricter exhaust standards. My daughter Elena Ortiz has asthma and attends Jefferson Elementary."
+            },
+            {
+              "passageId": 9,
+              "commentId": 109,
+              "relevant": false,
+              "text": "The lake is a critical resting stop for migrating birds. Protect this habitat from development."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.1
+        },
+        {
+          "i": 5,
+          "mode": "lexical",
+          "ids": [],
+          "matches": [],
+          "ndcg": 0,
+          "precision": 0
+        },
+        {
+          "i": 5,
+          "mode": "semantic",
+          "ids": [
+            5
+          ],
+          "matches": [
+            {
+              "passageId": 5,
+              "commentId": 105,
+              "relevant": true,
+              "text": "I oppose the rule because updating freight trucks will impose compliance costs on small trucking companies."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.1
+        },
+        {
+          "i": 5,
+          "mode": "hybrid",
+          "ids": [
+            5
+          ],
+          "matches": [
+            {
+              "passageId": 5,
+              "commentId": 105,
+              "relevant": true,
+              "text": "I oppose the rule because updating freight trucks will impose compliance costs on small trucking companies."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.1
+        },
+        {
+          "i": 5,
+          "mode": "native",
+          "ids": [
+            5
+          ],
+          "matches": [
+            {
+              "passageId": 5,
+              "commentId": 105,
+              "relevant": true,
+              "text": "I oppose the rule because updating freight trucks will impose compliance costs on small trucking companies."
+            }
+          ],
+          "ndcg": 1,
+          "precision": 0.1
+        }
+      ],
+      "regressions": [
+        {
+          "name": "personalized phrase",
+          "term": "Elena Ortiz",
+          "expectedLiteral": [
+            2
+          ],
+          "ids": [
+            2
+          ],
+          "exactLiteralMatch": true
+        },
+        {
+          "name": "quoted phrase",
+          "term": "drinking water",
+          "expectedLiteral": [
+            7,
+            8
+          ],
+          "ids": [
+            7,
+            8
+          ],
+          "exactLiteralMatch": true
+        },
+        {
+          "name": "case",
+          "term": "MAYA CHEN",
+          "expectedLiteral": [
+            7
+          ],
+          "ids": [
+            7
+          ],
+          "exactLiteralMatch": true
+        },
+        {
+          "name": "accent",
+          "term": "José García",
+          "expectedLiteral": [
+            7
+          ],
+          "ids": [
+            7
+          ],
+          "exactLiteralMatch": true
+        },
+        {
+          "name": "accent folding",
+          "term": "Jose Garcia",
+          "expectedLiteral": [],
+          "ids": [],
+          "exactLiteralMatch": true
+        },
+        {
+          "name": "no match",
+          "term": "nonexistent token",
+          "expectedLiteral": [],
+          "ids": [],
+          "exactLiteralMatch": true
+        },
+        {
+          "name": "multi-topic provenance",
+          "term": "home addresses",
+          "expectedLiteral": [
+            13,
+            14
+          ],
+          "ids": [
+            13,
+            14
+          ],
+          "exactLiteralMatch": true
+        }
+      ]
+    }
+  ]
+}

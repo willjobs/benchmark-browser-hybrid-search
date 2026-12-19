@@ -1,0 +1,119 @@
+{
+  "timestamp": "2026-12-19T21:42:09.309Z",
+  "browser": "chromium",
+  "browserVersion": "159.0.8154.108",
+  "platform": "darwin",
+  "release": "25.6.0",
+  "cpu": "Apple M1 Pro",
+  "cores": 10,
+  "ram": 34359738368,
+  "model": {
+    "model": "Xenova/all-MiniLM-L6-v2",
+    "dtype": "q8",
+    "inferenceMs": 177.07066699999996
+  },
+  "results": [
+    {
+      "engine": "vec-demo",
+      "n": 0,
+      "quality": true,
+      "isolated": false,
+      "runs": [
+        {
+          "round": 0,
+          "queries": [],
+          "checks": [],
+          "maxMainThreadGap": 20.700000047683716
+        }
+      ],
+      "errors": [
+        {
+          "round": 0,
+          "error": "Error: RuntimeError: Aborted(Attempt to set `Module.postRun` after it has already been processed.  This can happen, for example, when code is injected via '--post-js' rather than '--pre-js')\n    at abort (http://127.0.0.1:4173/runtime/vec/sqlite3.mjs:602:11)\n    at Object.set (http://127.0.0.1:4173/runtime/vec/sqlite3.mjs:412:9)\n    at sqlite3InitModule (http://127.0.0.1:4173/runtime/vec/sqlite3.mjs:5922:36)\n    at async Object.init (http://127.0.0.1:4173/worker.js:21:9)\n    at async self.onmessage (http://127.0.0.1:4173/worker.js:76:15)"
+        }
+      ],
+      "comments": 24,
+      "requests": [
+        {
+          "url": "http://127.0.0.1:4173/",
+          "method": "GET"
+        },
+        {
+          "url": "http://127.0.0.1:4173/client.js",
+          "method": "GET"
+        },
+        {
+          "url": "http://127.0.0.1:4173/fixtures.js",
+          "method": "GET"
+        },
+        {
+          "url": "http://127.0.0.1:4173/worker.js",
+          "method": "GET"
+        },
+        {
+          "url": "http://127.0.0.1:4173/fixtures.js",
+          "method": "GET"
+        },
+        {
+          "url": "http://127.0.0.1:4173/runtime/vec/sqlite3.mjs",
+          "method": "GET"
+        },
+        {
+          "url": "http://127.0.0.1:4173/runtime/vec/sqlite3.wasm",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "engine": "vec-demo",
+      "n": 1000,
+      "quality": false,
+      "isolated": false,
+      "runs": [
+        {
+          "round": 0,
+          "queries": [],
+          "checks": [],
+          "maxMainThreadGap": 20.299999952316284
+        }
+      ],
+      "errors": [
+        {
+          "round": 0,
+          "error": "Error: RuntimeError: Aborted(Attempt to set `Module.postRun` after it has already been processed.  This can happen, for example, when code is injected via '--post-js' rather than '--pre-js')\n    at abort (http://127.0.0.1:4173/runtime/vec/sqlite3.mjs:602:11)\n    at Object.set (http://127.0.0.1:4173/runtime/vec/sqlite3.mjs:412:9)\n    at sqlite3InitModule (http://127.0.0.1:4173/runtime/vec/sqlite3.mjs:5922:36)\n    at async Object.init (http://127.0.0.1:4173/worker.js:21:9)\n    at async self.onmessage (http://127.0.0.1:4173/worker.js:76:15)"
+        }
+      ],
+      "comments": 336,
+      "requests": [
+        {
+          "url": "http://127.0.0.1:4173/",
+          "method": "GET"
+        },
+        {
+          "url": "http://127.0.0.1:4173/client.js",
+          "method": "GET"
+        },
+        {
+          "url": "http://127.0.0.1:4173/fixtures.js",
+          "method": "GET"
+        },
+        {
+          "url": "http://127.0.0.1:4173/worker.js",
+          "method": "GET"
+        },
+        {
+          "url": "http://127.0.0.1:4173/fixtures.js",
+          "method": "GET"
+        },
+        {
+          "url": "http://127.0.0.1:4173/runtime/vec/sqlite3.mjs",
+          "method": "GET"
+        },
+        {
+          "url": "http://127.0.0.1:4173/runtime/vec/sqlite3.wasm",
+          "method": "GET"
+        }
+      ]
+    }
+  ]
+}

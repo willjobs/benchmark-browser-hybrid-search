@@ -6,7 +6,10 @@
   "scripts": {
     "prepareRuntime": "node prepare.mjs",
     "benchmark": "node run.mjs",
-    "model": "node model.mjs"
+    "model": "node model.mjs",
+    "evidence": "node evidence-run.mjs",
+    "memory": "node memory.mjs",
+    "persistence": "node persistence.mjs"
   },
   "repository": {
     "type": "git",

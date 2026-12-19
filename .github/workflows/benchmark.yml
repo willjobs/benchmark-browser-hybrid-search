@@ -1,0 +1,38 @@
+name: Browser benchmark
+on:
+  workflow_dispatch:
+    inputs:
+      sizes:
+        description: Passage counts (comma-separated)
+        default: "1000,10000"
+      repeats:
+        description: Independent builds
+        default: "2"
+jobs:
+  benchmark:
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, firefox, webkit]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+      - run: npm ci
+      - run: npm run prepareRuntime
+      - run: npx playwright install --with-deps ${{ matrix.browser }}
+      - run: npm run benchmark
+        env:
+          BROWSER: ${{ matrix.browser }}
+          SIZES: ${{ inputs.sizes }}
+          REPEATS: ${{ inputs.repeats }}
+          RESULTS: results-${{ matrix.browser }}.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: benchmark-${{ matrix.browser }}
+          path: results-${{ matrix.browser }}.json

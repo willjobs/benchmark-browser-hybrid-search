@@ -1,0 +1,11 @@
+import {pipeline,env} from '@huggingface/transformers';
+import {qualityRows,queries} from './fixtures.js';
+import fs from 'node:fs/promises';
+env.cacheDir='.cache';
+const model='Xenova/all-MiniLM-L6-v2';
+const extractor=await pipeline('feature-extraction',model,{dtype:'q8',device:'cpu'});
+const texts=[...qualityRows.map(r=>r.text),...queries.map(q=>q.semantic)];
+const start=performance.now();
+const result=await extractor(texts,{pooling:'mean',normalize:true});
+const arrays=result.tolist();
+await fs.writeFile('model-vectors.json',JSON.stringify({model,dtype:'q8',inferenceMs:performance.now()-start,docs:arrays.slice(0,qualityRows.length),queries:arrays.slice(qualityRows.length)}));

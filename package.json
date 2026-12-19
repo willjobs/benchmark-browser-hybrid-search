@@ -1,0 +1,32 @@
+{
+  "name": "benchmark",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "prepareRuntime": "node prepare.mjs",
+    "benchmark": "node run.mjs",
+    "model": "node model.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/willjobs/benchmark-browser-hybrid-search.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/willjobs/benchmark-browser-hybrid-search/issues"
+  },
+  "homepage": "https://github.com/willjobs/benchmark-browser-hybrid-search#readme",
+  "dependencies": {
+    "@huggingface/transformers": "4.3.2",
+    "@orama/orama": "3.1.18",
+    "esbuild": "0.27.3",
+    "playwright": "1.66.1",
+    "pyodide": "0.28.3",
+    "sqlite-vec-wasm-demo": "0.1.9",
+    "sqlite-wasm-vec": "0.1.11"
+  }
+}
